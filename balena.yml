@@ -2,7 +2,7 @@ name: "AdGuard Home"
 type: "sw.application"
 description: "AdGuard Home is a network-wide software for blocking ads & tracking."
 # renovate: datasource=docker depName=adguard/adguardhome
-version: 1.0.0
+version: 1.0.1
 post-provisioning: >-
   ## Usage instructions
 
